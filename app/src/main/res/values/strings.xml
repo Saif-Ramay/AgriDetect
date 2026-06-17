@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">AgriDetect</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+
+    <!-- Home Fragment -->
+    <string name="welcome_text">Hello, Farmer! 👋</string>
+    <string name="quick_scan">Quick Scan</string>
+    <string name="recent_scans">Recent Scans</string>
+    <string name="no_recent_scans">No scans yet. Start scanning!</string>
+
+    <!-- Scan Fragment -->
+    <string name="scan_title">Scan Plant</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_gallery">Choose from Gallery</string>
+    <string name="analyzing">Analyzing plant...</string>
+
+    <!-- Result Screen -->
+    <string name="result_title">Scan Result</string>
+    <string name="disease_name">Disease Name</string>
+    <string name="confidence">Confidence</string>
+    <string name="treatment">Treatment</string>
+    <string name="prevention">Prevention</string>
+
+    <!-- History Fragment -->
+    <string name="history_title">Scan History</string>
+    <string name="no_history">No history found</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="language">Language</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="notifications">Notifications</string>
+
+    <!-- Common -->
+    <string name="loading">Please wait...</string>
+    <string name="error_message">Something went wrong. Try again.</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

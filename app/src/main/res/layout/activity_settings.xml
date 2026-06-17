@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    tools:context=".activities.SettingsActivity">
+
+    <!-- Top Bar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_60sdp"
+        android:background="@color/green_primary"
+        android:paddingStart="@dimen/_16sdp"
+        android:paddingEnd="@dimen/_16sdp">
+
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="@dimen/_28sdp"
+            android:layout_height="@dimen/_28sdp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_back"
+            android:contentDescription="Back"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Settings"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_20ssp"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/_16sdp">
+
+<!--            &lt;!&ndash; General Section &ndash;&gt;-->
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="General"-->
+<!--                android:textSize="@dimen/_13ssp"-->
+<!--                android:textColor="@color/green_primary"-->
+<!--                android:textStyle="bold"-->
+<!--                android:layout_marginBottom="@dimen/_8sdp"-->
+<!--                android:layout_marginStart="@dimen/_4sdp"/>-->
+
+<!--            <androidx.cardview.widget.CardView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginBottom="@dimen/_16sdp"-->
+<!--                app:cardCornerRadius="12dp"-->
+<!--                app:cardElevation="2dp"-->
+<!--                app:cardBackgroundColor="@color/white">-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    &lt;!&ndash; Dark Mode &ndash;&gt;-->
+<!--                    <RelativeLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="@dimen/_60sdp"-->
+<!--                        android:paddingStart="@dimen/_16sdp"-->
+<!--                        android:paddingEnd="@dimen/_16sdp">-->
+
+<!--                        <ImageView-->
+<!--                            android:id="@+id/iv_dark"-->
+<!--                            android:layout_width="@dimen/_24sdp"-->
+<!--                            android:layout_height="@dimen/_24sdp"-->
+<!--                            android:layout_centerVertical="true"-->
+<!--                            android:src="@drawable/ic_dark_mode"-->
+<!--                            android:contentDescription="Dark Mode"-->
+<!--                            app:tint="#607D8B" />-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_toEndOf="@id/iv_dark"-->
+<!--                            android:layout_marginStart="@dimen/_14sdp"-->
+<!--                            android:layout_centerVertical="true"-->
+<!--                            android:orientation="vertical">-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="Dark Mode"-->
+<!--                                android:textSize="@dimen/_14ssp"-->
+<!--                                android:textColor="@color/text_primary"-->
+<!--                                android:textStyle="bold"/>-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="Switch to dark theme"-->
+<!--                                android:textSize="@dimen/_12ssp"-->
+<!--                                android:textColor="@color/text_hint"/>-->
+
+<!--                        </LinearLayout>-->
+
+<!--                        <com.google.android.material.switchmaterial.SwitchMaterial-->
+<!--                            android:id="@+id/switch_dark_mode"-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_alignParentEnd="true"-->
+<!--                            android:layout_centerVertical="true"-->
+<!--                            app:thumbTint="@color/toggle_thumb_selector"-->
+<!--                            app:trackTint="@color/toggle_track_selector"/>-->
+
+<!--                    </RelativeLayout>-->
+
+<!--                    &lt;!&ndash; Divider &ndash;&gt;-->
+<!--                    <View-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="1dp"-->
+<!--                        android:background="@color/divider"-->
+<!--                        android:layout_marginStart="@dimen/_16sdp"/>-->
+
+<!--                    &lt;!&ndash; Notifications &ndash;&gt;-->
+<!--                    <RelativeLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="@dimen/_60sdp"-->
+<!--                        android:paddingStart="@dimen/_16sdp"-->
+<!--                        android:paddingEnd="@dimen/_16sdp">-->
+
+<!--                        <ImageView-->
+<!--                            android:id="@+id/iv_notif"-->
+<!--                            android:layout_width="@dimen/_24sdp"-->
+<!--                            android:layout_height="@dimen/_24sdp"-->
+<!--                            android:layout_centerVertical="true"-->
+<!--                            android:src="@drawable/ic_notification"-->
+<!--                            android:contentDescription="Notifications"-->
+<!--                            app:tint="#FF9800" />-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_toEndOf="@id/iv_notif"-->
+<!--                            android:layout_marginStart="@dimen/_14sdp"-->
+<!--                            android:layout_centerVertical="true"-->
+<!--                            android:orientation="vertical">-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="Notifications"-->
+<!--                                android:textSize="@dimen/_14ssp"-->
+<!--                                android:textColor="@color/text_primary"-->
+<!--                                android:textStyle="bold"/>-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="Plant care reminders"-->
+<!--                                android:textSize="@dimen/_12ssp"-->
+<!--                                android:textColor="@color/text_hint"/>-->
+
+<!--                        </LinearLayout>-->
+
+<!--                        <com.google.android.material.switchmaterial.SwitchMaterial-->
+<!--                            android:id="@+id/switch_notifications"-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_alignParentEnd="true"-->
+<!--                            android:layout_centerVertical="true"-->
+<!--                            app:thumbTint="@color/toggle_thumb_selector"-->
+<!--                            app:trackTint="@color/toggle_track_selector"/>-->
+
+<!--                    </RelativeLayout>-->
+
+<!--                </LinearLayout>-->
+
+<!--            </androidx.cardview.widget.CardView>-->
+
+            <!-- About Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About"
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/green_primary"
+                android:textStyle="bold"
+                android:layout_marginBottom="@dimen/_8sdp"
+                android:layout_marginStart="@dimen/_4sdp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/_16sdp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Privacy Policy -->
+                    <LinearLayout
+                        android:id="@+id/ll_privacy_policy"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_60sdp"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/_16sdp"
+                        android:paddingEnd="@dimen/_16sdp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="@dimen/_24sdp"
+                            android:layout_height="@dimen/_24sdp"
+                            android:src="@drawable/ic_privacy"
+                            android:contentDescription="Privacy"
+                            app:tint="#2E7D32" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="@dimen/_14sdp"
+                            android:text="Privacy Policy"
+                            android:textSize="@dimen/_14ssp"
+                            android:textColor="@color/text_primary"
+                            android:textStyle="bold"/>
+
+                        <ImageView
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:src="@android:drawable/ic_media_next"
+                            android:contentDescription="Arrow"/>
+
+                    </LinearLayout>
+
+                    <!-- Divider -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/divider"
+                        android:layout_marginStart="@dimen/_16sdp"/>
+
+                    <!-- About App -->
+                    <LinearLayout
+                        android:id="@+id/ll_about"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_60sdp"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/_16sdp"
+                        android:paddingEnd="@dimen/_16sdp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="@dimen/_24sdp"
+                            android:layout_height="@dimen/_24sdp"
+                            android:src="@drawable/ic_info"
+                            android:contentDescription="About"
+                            app:tint="#2196F3" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="@dimen/_14sdp"
+                            android:text="About AgriDetect"
+                            android:textSize="@dimen/_14ssp"
+                            android:textColor="@color/text_primary"
+                            android:textStyle="bold"/>
+
+                        <ImageView
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:src="@android:drawable/ic_media_next"
+                            android:contentDescription="Arrow"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- App Version -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="AgriDetect v1.0"
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/text_hint"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/_8sdp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>

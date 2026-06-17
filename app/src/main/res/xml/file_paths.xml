@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<paths>
+    <files-path
+        name="plant_images"
+        path="." />
+    <cache-path
+        name="plant_cache"
+        path="." />
+    <external-cache-path
+        name="external_cache"
+        path="." />
+</paths>

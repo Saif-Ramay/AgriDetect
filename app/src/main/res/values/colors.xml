@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+
+
+    <!-- Primary Colors -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_light">#4CAF50</color>
+    <color name="green_extra_light">#E8F5E9</color>
+    <color name="green_accent">#69F0AE</color>
+
+    <!-- Background Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F9FBF9</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_healthy">#4CAF50</color>
+    <color name="status_diseased">#F44336</color>
+    <color name="status_warning">#FF9800</color>
+
+    <!-- Other -->
+    <color name="divider">#E0E0E0</color>
+    <color name="shadow">#1A000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+
+    <color name="toggle_thumb_on">#FFFFFF</color>
+    <color name="toggle_track_on">#2E7D32</color>
+    <color name="toggle_thumb_off">#FFFFFF</color>
+    <color name="toggle_track_off">#BDBDBD</color>
+
+
+</resources>
